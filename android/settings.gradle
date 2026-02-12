@@ -3,4 +3,6 @@ plugins { id("com.facebook.react.settings") }
 extensions.configure(com.facebook.react.ReactSettingsExtension){ ex -> ex.autolinkLibrariesFromCommand() }
 rootProject.name = 'SpinWheelDemoReactNative'
 include ':app'
+include ':react-native-spin-wheel'
+project(':react-native-spin-wheel').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-spin-wheel/app')
 includeBuild('../node_modules/@react-native/gradle-plugin')
